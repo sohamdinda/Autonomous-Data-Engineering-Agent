@@ -1,0 +1,6 @@
+order_id,customer_id,order_amount,order_status
+101,1001,2500,Completed
+102,1002,1500,Pending
+103,1003,3200,Completed
+104,1004,900,Cancelled
+105,1005,4500,Completed
